@@ -78,10 +78,10 @@ K-Means clustering showed how data naturally forms two groups, supporting classi
 
 ## Author
 
-Submitted by **Md. Faisal Ahmed**
-Student Id : 223001612
-Section : 08
-Course Code : CSE-301
-Course Title : Data Warehousing and Mining
+- Submitted by **Md. Faisal Ahmed**
+- Student Id : 223001612
+- Section : 08
+- Course Code : CSE-301
+- Course Title : Data Warehousing and Mining
 
-Submitted To : Ashrafur Rahman Chowdhury
+- Submitted To : Ashrafur Rahman Chowdhury
